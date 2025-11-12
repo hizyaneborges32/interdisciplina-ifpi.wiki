@@ -1,5 +1,5 @@
 # 1. Escopo do Projeto
-Delimitar as características do projeto. Descrever do que se trata,deixando claro o contexto que está sendo abordado.
+A digitalização no contexto educacional tem sido uma das principais tendências nos últimos anos, especialmente com a crescente adoção de tecnologias no ensino, tanto em escolas públicas quanto privadas. Este projeto visa automatizar e digitalizar processos da instituição de ensino, buscando otimizar a gestão acadêmica, o acompanhamento do progresso dos alunos e a interação entre professores, alunos e administradores.
 
 # 2. Problema
 
