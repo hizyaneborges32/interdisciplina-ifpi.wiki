@@ -8,28 +8,9 @@ A digitalização no contexto educacional tem sido uma das principais tendência
 |---|---|
 |O problema é | O processo de registro e controle de advertências dos alunos é feito de forma manual pelos professores, utilizando papéis ou planilhas. Muitas vezes, os professores esquecem de anotar as ocorrências, perdem registros ou não conseguem repassar essas informações corretamente para a coordenação e para os pais. Isso gera falhas na comunicação e dificulta o acompanhamento do comportamento dos alunos. |
 |O que afeta | Esse problema afeta diretamente os professores, que precisam lidar com registros manuais e correm o risco de perder informações importantes; a coordenação pedagógica, que não tem um controle atualizado das advertências; os alunos, que podem não receber o acompanhamento disciplinar adequado; e os pais ou responsáveis, que muitas vezes não são comunicados sobre o comportamento dos filhos na escola. |
-|O impacto do problema é | -Perda de informações importantes sobre o comportamento dos alunos;
-
--Falta de comunicação entre professores, coordenação e responsáveis;
-
--Dificuldade de acompanhamento e análise de reincidência de advertências;
-
--Demora na tomada de decisões pedagógicas ou disciplinares;
-
--Falta de transparência, o que pode prejudicar a relação entre escola e família. |
+|O impacto do problema é | Perda de informações importantes sobre o comportamento dos alunos;Falta de comunicação entre professores, coordenação e responsáveis;Dificuldade de acompanhamento e análise de reincidência de advertências;Demora na tomada de decisões pedagógicas ou disciplinares;Falta de transparência, o que pode prejudicar a relação entre escola e família. |
 |Uma solução seria | Implementar um Sistema Digital de Registro e Controle de Advertências, que permita aos professores registrar advertências de forma rápida e segura, diretamente em uma plataforma online.
-O sistema poderia:
-
--Armazenar todas as advertências no banco de dados da escola;
-
--Notificar automaticamente os pais sobre novas ocorrências;
-
--Gerar relatórios e históricos de advertências por aluno;
-
--Facilitar o acompanhamento pela coordenação pedagógica;
-
--Reduzir o retrabalho e os esquecimentos dos professores.
-
+O sistema poderia:Armazenar todas as advertências no banco de dados da escola;Notificar automaticamente os pais sobre novas ocorrências;Gerar relatórios e históricos de advertências por aluno;Facilitar o acompanhamento pela coordenação pedagógica;Reduzir o retrabalho e os esquecimentos dos professores.
 Com essa solução, a escola teria um controle mais organizado e transparente, garantindo que todas as advertências sejam registradas corretamente e que os pais estejam sempre informados sobre o comportamento dos alunos.|
 
 ## 2.2 Problemas a serem resolvidos
