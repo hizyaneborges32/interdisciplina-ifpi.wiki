@@ -12,8 +12,17 @@ A digitalização no contexto educacional tem sido uma das principais tendência
 |Uma solução seria | Implementar um Sistema Digital de Registro e Controle de Advertências, que permita aos professores registrar advertências de forma rápida e segura, diretamente em uma plataforma online.O sistema poderia:Armazenar todas as advertências no banco de dados da escola;Notificar automaticamente os pais sobre novas ocorrências;Gerar relatórios e históricos de advertências por aluno;Facilitar o acompanhamento pela coordenação pedagógica;Reduzir o retrabalho e os esquecimentos dos professores.Com essa solução, a escola teria um controle mais organizado e transparente, garantindo que todas as advertências sejam registradas corretamente e que os pais estejam sempre informados sobre o comportamento dos alunos.|
 
 ## 2.2 Problemas a serem resolvidos
+-Embora o registro de advertências já seja feito de forma digital, o sistema atual não notifica os pais automaticamente. Isso obriga os professores e a coordenação a fazer o repasse manualmente, gerando atrasos e perda de informações.
+-Como não há integração entre o sistema digital e os canais de comunicação (e-mail, aplicativo ou mensagem), é necessário imprimir ou preencher formulários físicos para entregar aos responsáveis, duplicando o trabalho.
+-Devido à falta de notificação automática, muitos pais não ficam cientes das advertências dos filhos, o que dificulta o acompanhamento do comportamento e prejudica o vínculo entre escola e família.
+-Mesmo que as advertências sejam registradas digitalmente, não há registro formal da data e do meio de comunicação utilizado para avisar os pais, tornando difícil comprovar que a escola notificou o responsável.
+-O sistema existente não está conectado a serviços de e-mail, SMS ou aplicativos, limitando sua funcionalidade e reduzindo sua eficiência no acompanhamento disciplinar.
 
 # 3. Descrição da Parte Interessada e do Usuário
+-Professores: registram as advertências no sistema e acompanham o histórico dos alunos.
+-Coordenação Pedagógica: monitora as ocorrências e gera relatórios de comportamento.
+-Pais/Responsáveis: recebem notificações automáticas sobre as advertências dos filhos.
+-Equipe Administrativa/TI: gerencia o sistema, mantém dados atualizados e garante o funcionamento.
 
 # 4. Visão Geral do Produto
 
