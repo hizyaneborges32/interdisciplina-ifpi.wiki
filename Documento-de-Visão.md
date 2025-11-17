@@ -38,33 +38,44 @@ O uso constante de impressões gera gastos e vai contra práticas sustentáveis 
 Como tudo é manual, há chances de erros como esquecer de enviar o papel, entregar ao aluno errado ou não registrar o recebimento;
 
 # 3. Descrição da Parte Interessada e do Usuário
+
+
 1. Coordenação Pedagógica:
+
 -Responsável por acompanhar a disciplina dos alunos;
 
 -Precisa de um sistema eficiente que facilite o registro, controle e acompanhamento das advertências;
 
 -Interesse: melhorar a comunicação com os responsáveis e reduzir retrabalho manual.
 
+
 2. Professores e Servidores:
+
 -São quem registra advertências no SUAP;
 
 -Necessitam de um processo simples, rápido e confiável;
 
 -Interesse: eliminar uso de papel e garantir que os responsáveis estejam cientes das advertências.
 
+
 3. Pais e Responsáveis pelos Alunos:
+
 -São os principais destinatários das advertências;
 
 -Precisam receber notificações de forma rápida, clara e acessível;
 
 -Interesse: acompanhar o comportamento dos alunos e estar informados sem depender de papel.
 
+
 4. Alunos:
+
 -São os sujeitos das advertências;
 
 -Interesse: garantir que o acompanhamento disciplinar seja transparente e que informações cheguem aos responsáveis corretamente.
 
+
 5. Equipe que desenvolverá o projeto do IFPI:
+
 -Responsável por implementar, manter e integrar o novo módulo ao SUAP;
 
 -Interesse: garantir compatibilidade, segurança e estabilidade do sistema.
