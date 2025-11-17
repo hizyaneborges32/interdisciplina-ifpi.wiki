@@ -27,15 +27,53 @@ A digitalização no contexto educacional tem sido uma das principais tendência
 # 4. Visão Geral do Produto
 
 ## 4.1 Perspectiva do Produto
+O produto será uma melhoria do sistema SUAP já existente no IFPI.
+Atualmente, quando uma advertência é registrada para um aluno, a comunicação com os pais não acontece automaticamente — os servidores precisam imprimir um aviso em papel e enviar manualmente.
+A proposta é criar um módulo digital dentro do próprio SUAP que envie notificações diretamente para os responsáveis (por e-mail, aplicativo ou painel do responsável), eliminando o uso de papel e agilizando o processo.
 
 ## 4.2 Resumo dos Recursos
+-Envio automático de advertências para pais e responsáveis;
+
+-Área no SUAP onde os responsáveis podem visualizar todas as advertências do aluno;
+
+-Registro de confirmação de leitura pelo responsável;
+
+-Histórico de advertências organizado por data;
+
+-Painel administrativo para que servidores possam registrar advertências sem precisar imprimir avisos.
 
 # 5. Recursos do Produto(Funcionalidade)
 
 # 6. Restrições
 
 ## 6.1 Restrições de Design 
+-A interface deve seguir o padrão visual atual do SUAP para manter consistência;
+
+-As telas devem ser simples para que pais com pouca familiaridade com tecnologia consigam usar;
+
+-O módulo precisa se adaptar tanto ao computador quanto ao celular (responsividade).
 
 ## 6.2 Restrições de Segurança
+-As informações dos alunos são confidenciais e devem ser protegidas conforme a LGPD;
 
+-O acesso dos responsáveis deve ser autenticado (login e senha, ou verificação por e-mail);
+
+-Os servidores só podem visualizar os alunos pertencentes às suas turmas/setores;
+
+Todas as ações devem ser registradas em log (quem registrou advertência, quando, quem visualizou etc.).
 ## 6.3 Restrições de Metodologia(Processos e Ferramentas)
+-O sistema precisa ser compatível com a estrutura atual do SUAP (Django/Python, PostgreSQL);
+
+-O desenvolvimento deve seguir metodologias ágeis simples (como Scrum ou Kanban), já que sou iniciante;
+
+Ferramentas recomendadas:
+
+.Git e GitHub para versionamento;
+
+.Figma para prototipação;
+
+.Postman para testar APIs;
+
+.VS Code como editor de código;
+
+-O módulo deve ser testado antes de ser integrado ao SUAP oficial para evitar erros no sistema principal.
