@@ -14,28 +14,28 @@ Atualmente, quando um aluno recebe uma advertência no IFPI, o SUAP não comunic
 
 ## 2.2 Problemas a serem resolvidos
 1.Falta de comunicação imediata com os pais:
-O SUAP não envia nenhum aviso automático quando uma advertência é registrada, fazendo com que os responsáveis só saibam do problema muito tempo depois.
+O SUAP não envia nenhum aviso automático quando uma advertência é registrada, fazendo com que os responsáveis só saibam do problema muito tempo depois;
 
 2.Dependência de avisos em papel:
-A escola precisa imprimir advertências e enviá-las manualmente para os pais, o que aumenta o risco de perda, atraso ou esquecimento.
+A escola precisa imprimir advertências e enviá-las manualmente para os pais, o que aumenta o risco de perda, atraso ou esquecimento;
 
 3.Processo lento e burocrático:
-O uso de papel torna o processo demorado e exige trabalho extra dos servidores, que precisam imprimir, assinar, entregar e registrar tudo manualmente.
+O uso de papel torna o processo demorado e exige trabalho extra dos servidores, que precisam imprimir, assinar, entregar e registrar tudo manualmente;
 
 4.Falta de confirmação de leitura:
-Não existe uma forma de verificar se os pais realmente receberam e leram a advertência.
+Não existe uma forma de verificar se os pais realmente receberam e leram a advertência;
 
 5.Ausência de um histórico centralizado para responsáveis:
-Os pais não têm acesso digital organizado às advertências do aluno, dificultando o acompanhamento do comportamento escolar.
+Os pais não têm acesso digital organizado às advertências do aluno, dificultando o acompanhamento do comportamento escolar;
 
 6.Baixa eficiência no acompanhamento disciplinar:
-A coordenação não consegue identificar rapidamente se os responsáveis estão cientes e envolvidos no processo educativo do aluno.
+A coordenação não consegue identificar rapidamente se os responsáveis estão cientes e envolvidos no processo educativo do aluno;
 
 6.Custo e desperdício de papel:
-O uso constante de impressões gera gastos e vai contra práticas sustentáveis de digitalização de processos.
+O uso constante de impressões gera gastos e vai contra práticas sustentáveis de digitalização de processos;
 
 7.Risco de falhas humanas:
-Como tudo é manual, há chances de erros como esquecer de enviar o papel, entregar ao aluno errado ou não registrar o recebimento.
+Como tudo é manual, há chances de erros como esquecer de enviar o papel, entregar ao aluno errado ou não registrar o recebimento;
 
 # 3. Descrição da Parte Interessada e do Usuário
 1.1 Coordenação Pedagógica:
@@ -80,22 +80,22 @@ A proposta é criar um módulo digital dentro do próprio SUAP que envie notific
 -Painel administrativo para que servidores possam registrar advertências sem precisar imprimir avisos.
 
 # 5. Recursos do Produto(Funcionalidade)
-1.Cadastro de responsáveis
+1.Cadastro de responsáveis:
 Permitir que os responsáveis tenham acesso ao SUAP ou recebam notificações por e-mail/telefone.
 
-2.Notificação automática
+2.Notificação automática:
 Assim que a advertência for registrada, o sistema envia uma notificação para o responsável.
 
-3.Painel do responsável
+3.Painel do responsável:
 Visualização das advertências, datas, motivos e professores que registraram.
 
-4.Aviso com confirmação de leitura
+4.Aviso com confirmação de leitura:
 O responsável deve confirmar que leu a advertência, e essa confirmação fica registrada no SUAP.
 
-5.Histórico e relatórios
+5.Histórico e relatórios:
 Listagem de todas as advertências de cada aluno, gerando relatórios para a coordenação.
 
-6.Alertas para servidores
+6.Alertas para servidores:
 Caso o responsável não visualize a advertência dentro de um tempo definido, o sistema alerta a escola.
 
 # 6. Restrições
@@ -108,7 +108,7 @@ Caso o responsável não visualize a advertência dentro de um tempo definido, o
 -O módulo precisa se adaptar tanto ao computador quanto ao celular (responsividade).
 
 ## 6.2 Restrições de Segurança
--As informações dos alunos são confidenciais e devem ser protegidas conforme a LGPD;
+-As informações dos alunos são confidenciais e devem ser protegidas conforme a LGPD(Lei Geral de Proteção de Dados Pessoais — lei brasileira (Lei nº 13.709/2018) que define como dados pessoais devem ser coletados, usados, armazenados e protegidos.);
 
 -O acesso dos responsáveis deve ser autenticado (login e senha, ou verificação por e-mail);
 
@@ -118,15 +118,15 @@ Todas as ações devem ser registradas em log (quem registrou advertência, quan
 ## 6.3 Restrições de Metodologia(Processos e Ferramentas)
 -O sistema precisa ser compatível com a estrutura atual do SUAP (Django/Python, PostgreSQL);
 
--O desenvolvimento deve seguir metodologias ágeis simples (como Scrum ou Kanban), já que sou iniciante;
+-O desenvolvimento deve seguir metodologias ágeis simples (como Scrum ou Kanban).
 
 Ferramentas recomendadas:
 
 1.Git e GitHub para versionamento;
 
-2.Figma para prototipação;
+2.Figma para prototipação(Figma é uma ferramenta de design que permite criar protótipos e layouts de telas de sites e sistemas.);
 
-3.Postman para testar APIs;
+3.Postman para testar APIs(Postman é uma ferramenta usada para testar APIs, que são os “canais” de comunicação entre o sistema e outras partes (como o SUAP ou envio de notificações).);
 
 4.VS Code como editor de código.
 
