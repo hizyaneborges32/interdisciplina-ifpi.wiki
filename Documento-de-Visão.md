@@ -1,7 +1,8 @@
 # 1. Escopo do Projeto
-A digitalização no contexto educacional tem sido uma das principais tendências nos últimos anos, especialmente com a crescente adoção de tecnologias no ensino, tanto em escolas públicas quanto privadas. Este projeto visa automatizar e digitalizar processos da instituição de ensino, buscando otimizar a gestão acadêmica, o acompanhamento do progresso dos alunos e a interação entre professores,pais e alunos.
+O objetivo deste projeto é desenvolver um módulo digital dentro do SUAP do IFPI que permita a comunicação automática de advertências para os pais ou responsáveis pelos alunos. O sistema atual não envia essas informações diretamente, exigindo o uso de avisos impressos e entregues manualmente. Com a nova solução, todo o processo será digital, rápido e sem necessidade de papel. 
 
 # 2. Problema
+Atualmente, quando um aluno recebe uma advertência no IFPI, o SUAP não comunica automaticamente os pais ou responsáveis,ou seja,os própios professores,diretores,etc,precisam imprimir um aviso e entregar manualmente.
 
 ## 2.1 Instrução do problema
 |     |     |
@@ -9,20 +10,56 @@ A digitalização no contexto educacional tem sido uma das principais tendência
 |O problema é | O processo de registro e controle de advertências dos alunos é feito de forma manual pelos professores, utilizando papéis ou planilhas. Muitas vezes, os professores esquecem de anotar as ocorrências, perdem registros ou não conseguem repassar essas informações corretamente para a coordenação e para os pais. Isso gera falhas na comunicação e dificulta o acompanhamento do comportamento dos alunos. |
 |O que afeta | Esse problema afeta diretamente os professores, que precisam lidar com registros manuais e correm o risco de perder informações importantes; a coordenação pedagógica, que não tem um controle atualizado das advertências; os alunos, que podem não receber o acompanhamento disciplinar adequado; e os pais ou responsáveis, que muitas vezes não são comunicados sobre o comportamento dos filhos na escola. |
 |O impacto do problema é | Perda de informações importantes sobre o comportamento dos alunos;Falta de comunicação entre professores, coordenação e responsáveis;Dificuldade de acompanhamento e análise de reincidência de advertências;Demora na tomada de decisões pedagógicas ou disciplinares;Falta de transparência, o que pode prejudicar a relação entre escola e família. |
-|Uma solução seria | Implementar um Sistema Digital de Registro e Controle de Advertências, que permita aos professores registrar advertências de forma rápida e segura, diretamente em uma plataforma online.O sistema poderia:Armazenar todas as advertências no banco de dados da escola;Notificar automaticamente os pais sobre novas ocorrências;Gerar relatórios e históricos de advertências por aluno;Facilitar o acompanhamento pela coordenação pedagógica;Reduzir o retrabalho e os esquecimentos dos professores.Com essa solução, a escola teria um controle mais organizado e transparente, garantindo que todas as advertências sejam registradas corretamente e que os pais estejam sempre informados sobre o comportamento dos alunos.|
+|Uma solução seria | A solução é desenvolver um módulo digital integrado ao SUAP que permita que todas as advertências registradas para um aluno sejam comunicadas automaticamente aos pais ou responsáveis, sem necessidade de enviar avisos em papel.|
 
 ## 2.2 Problemas a serem resolvidos
--Embora o registro de advertências já seja feito de forma digital, o sistema atual não notifica os pais automaticamente. Isso obriga os professores e a coordenação a fazer o repasse manualmente, gerando atrasos e perda de informações.
--Como não há integração entre o sistema digital e os canais de comunicação (e-mail, aplicativo ou mensagem), é necessário imprimir ou preencher formulários físicos para entregar aos responsáveis, duplicando o trabalho.
--Devido à falta de notificação automática, muitos pais não ficam cientes das advertências dos filhos, o que dificulta o acompanhamento do comportamento e prejudica o vínculo entre escola e família.
--Mesmo que as advertências sejam registradas digitalmente, não há registro formal da data e do meio de comunicação utilizado para avisar os pais, tornando difícil comprovar que a escola notificou o responsável.
--O sistema existente não está conectado a serviços de e-mail, SMS ou aplicativos, limitando sua funcionalidade e reduzindo sua eficiência no acompanhamento disciplinar.
+1.Falta de comunicação imediata com os pais:
+O SUAP não envia nenhum aviso automático quando uma advertência é registrada, fazendo com que os responsáveis só saibam do problema muito tempo depois.
+
+2.Dependência de avisos em papel:
+A escola precisa imprimir advertências e enviá-las manualmente para os pais, o que aumenta o risco de perda, atraso ou esquecimento.
+
+3.Processo lento e burocrático:
+O uso de papel torna o processo demorado e exige trabalho extra dos servidores, que precisam imprimir, assinar, entregar e registrar tudo manualmente.
+
+4.Falta de confirmação de leitura:
+Não existe uma forma de verificar se os pais realmente receberam e leram a advertência.
+
+5.Ausência de um histórico centralizado para responsáveis:
+Os pais não têm acesso digital organizado às advertências do aluno, dificultando o acompanhamento do comportamento escolar.
+
+6.Baixa eficiência no acompanhamento disciplinar:
+A coordenação não consegue identificar rapidamente se os responsáveis estão cientes e envolvidos no processo educativo do aluno.
+
+6.Custo e desperdício de papel:
+O uso constante de impressões gera gastos e vai contra práticas sustentáveis de digitalização de processos.
+
+7.Risco de falhas humanas:
+Como tudo é manual, há chances de erros como esquecer de enviar o papel, entregar ao aluno errado ou não registrar o recebimento.
 
 # 3. Descrição da Parte Interessada e do Usuário
--Professores: registram as advertências no sistema e acompanham o histórico dos alunos.
--Coordenação Pedagógica: monitora as ocorrências e gera relatórios de comportamento.
--Pais/Responsáveis: recebem notificações automáticas sobre as advertências dos filhos.
--Equipe Administrativa/TI: gerencia o sistema, mantém dados atualizados e garante o funcionamento.
+1.1 Coordenação Pedagógica:
+-Responsável por acompanhar a disciplina dos alunos;
+-Precisa de um sistema eficiente que facilite o registro, controle e acompanhamento das advertências;
+-Interesse: melhorar a comunicação com os responsáveis e reduzir retrabalho manual.
+
+1.2 Professores e Servidores:
+-São quem registra advertências no SUAP;
+-Necessitam de um processo simples, rápido e confiável;
+-Interesse: eliminar uso de papel e garantir que os responsáveis estejam cientes das advertências.
+
+1.3 Pais e Responsáveis pelos Alunos:
+-São os principais destinatários das advertências;
+-Precisam receber notificações de forma rápida, clara e acessível;
+-Interesse: acompanhar o comportamento dos alunos e estar informados sem depender de papel.
+
+1.4 Alunos:
+-São os sujeitos das advertências;
+-Interesse: garantir que o acompanhamento disciplinar seja transparente e que informações cheguem aos responsáveis corretamente.
+
+1.5 Equipe que desenvolverá o projeto do IFPI:
+-Responsável por implementar, manter e integrar o novo módulo ao SUAP;
+-Interesse: garantir compatibilidade, segurança e estabilidade do sistema.
 
 # 4. Visão Geral do Produto
 
@@ -85,12 +122,12 @@ Todas as ações devem ser registradas em log (quem registrou advertência, quan
 
 Ferramentas recomendadas:
 
-.Git e GitHub para versionamento;
+1.Git e GitHub para versionamento;
 
-.Figma para prototipação;
+2.Figma para prototipação;
 
-.Postman para testar APIs;
+3.Postman para testar APIs;
 
-.VS Code como editor de código;
+4.VS Code como editor de código.
 
 -O módulo deve ser testado antes de ser integrado ao SUAP oficial para evitar erros no sistema principal.
