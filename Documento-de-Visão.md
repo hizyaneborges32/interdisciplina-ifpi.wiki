@@ -43,6 +43,23 @@ A proposta é criar um módulo digital dentro do próprio SUAP que envie notific
 -Painel administrativo para que servidores possam registrar advertências sem precisar imprimir avisos.
 
 # 5. Recursos do Produto(Funcionalidade)
+1.Cadastro de responsáveis
+Permitir que os responsáveis tenham acesso ao SUAP ou recebam notificações por e-mail/telefone.
+
+2.Notificação automática
+Assim que a advertência for registrada, o sistema envia uma notificação para o responsável.
+
+3.Painel do responsável
+Visualização das advertências, datas, motivos e professores que registraram.
+
+4.Aviso com confirmação de leitura
+O responsável deve confirmar que leu a advertência, e essa confirmação fica registrada no SUAP.
+
+5.Histórico e relatórios
+Listagem de todas as advertências de cada aluno, gerando relatórios para a coordenação.
+
+6.Alertas para servidores
+Caso o responsável não visualize a advertência dentro de um tempo definido, o sistema alerta a escola.
 
 # 6. Restrições
 
