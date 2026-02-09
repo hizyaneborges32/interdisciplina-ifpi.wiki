@@ -1,7 +1,8 @@
 # 1. Escopo do Projeto
-O objetivo deste projeto é desenvolver um módulo digital dentro do SUAP do IFPI que permita a comunicação automática de advertências para os pais ou responsáveis pelos alunos. O sistema atual não envia essas informações diretamente, exigindo o uso de avisos impressos e entregues manualmente. Com a nova solução, todo o processo será digital, rápido e sem necessidade de papel. 
+O objetivo deste projeto é desenvolver um módulo digital dentro do SUAP do IFPI que permita a comunicação automática de advertências para os pais ou responsáveis pelos alunos. O sistema atual não envia essas informações diretamente, exigindo o uso de avisos impressos e entregues manualmente. Com a nova solução, todo o processo será digital, rápido e sem necessidade de papel.
 
-# 2. Problema
+# 2. Diagrama de Classes
+
 Atualmente, quando um aluno recebe uma advertência no IFPI, o SUAP não comunica automaticamente os pais ou responsáveis,ou seja,os própios professores,diretores,etc,precisam imprimir um aviso e entregar manualmente.
 
 ## 2.1 Instrução do problema
