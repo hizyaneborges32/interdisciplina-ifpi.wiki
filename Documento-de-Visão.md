@@ -43,18 +43,18 @@ Como tudo é manual, há chances de erros como esquecer de enviar o papel, entre
 
 
 ## 3.1 Resumo das Partes Interessadas
-Direção Geral/Ensino: Interessados na conformidade legal e estatísticas.
+-Direção Geral/Ensino: Interessados na conformidade legal e estatísticas;
 
-Corpo Docente: Interessados na agilidade do relato.
+-Corpo Docente: Interessados na agilidade do relato;
 
-Responsáveis: Interessados no acompanhamento imediato da conduta dos filhos.
+-Responsáveis: Interessados no acompanhamento imediato da conduta dos filhos.
 
 ## 3.2 Resumo dos Usuários
-Administrador: Gerencia usuários e permissões.
+-Administrador: Gerencia usuários e permissões;
 
--Emissor (Prof./Coord.): Registra a ocorrência inicial.
+-Emissor (Prof./Coord.): Registra a ocorrência inicial;
 
--Gestor (Coordenador): Analisa, define penalidades e assina.
+-Gestor (Coordenador): Analisa, define penalidades e assina;
 
 -Aluno/Responsável: Visualiza e assina a ciência da infração.
 
@@ -66,11 +66,11 @@ Atualmente, quando uma advertência é registrada para um aluno, a comunicação
 O SGIE funcionará como um módulo complementar à gestão acadêmica, focado exclusivamente no ciclo de vida das sanções disciplinares conforme a Organização Didática do IFPI.
 
 ## 4.2 Resumo dos Recursos
--Notificações automáticas via e-mail/push.
+-Notificações automáticas via e-mail/push;
 
--Motor de regras para sugestão de penalidades.
+-Motor de regras para sugestão de penalidades;
 
--Módulo de assinatura digital/token.
+-Módulo de assinatura digital/token;
 
 -Dashboard de reincidências.
 
