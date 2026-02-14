@@ -1,5 +1,5 @@
 # 1. Escopo do Projeto
-O objetivo deste projeto é desenvolver um módulo digital dentro do SUAP do IFPI que permita a comunicação automática de advertências para os pais ou responsáveis pelos alunos. O sistema atual não envia essas informações diretamente, exigindo o uso de avisos impressos e entregues manualmente. Com a nova solução, todo o processo será digital, rápido e sem necessidade de papel.
+O projeto consiste no desenvolvimento de um Sistema de Gestão de Infrações Escolares (SGIE) para o IFPI. O sistema automatiza desde o relato inicial da indisciplina até o arquivamento da ocorrência, integrando professores, coordenadores, alunos e responsáveis em uma plataforma única com assinaturas digitais.
 
 # 2. Diagrama de Classes
 
@@ -11,11 +11,12 @@ Atualmente, quando um aluno recebe uma advertência no IFPI, o SUAP não comunic
 |O problema é | O processo de registro e controle de advertências dos alunos é feito de forma manual pelos professores, utilizando papéis ou planilhas. Muitas vezes, os professores esquecem de anotar as ocorrências, perdem registros ou não conseguem repassar essas informações corretamente para a coordenação e para os pais. Isso gera falhas na comunicação e dificulta o acompanhamento do comportamento dos alunos. |
 |O que afeta | Esse problema afeta diretamente os professores, que precisam lidar com registros manuais e correm o risco de perder informações importantes; a coordenação pedagógica, que não tem um controle atualizado das advertências; os alunos, que podem não receber o acompanhamento disciplinar adequado; e os pais ou responsáveis, que muitas vezes não são comunicados sobre o comportamento dos filhos na escola. |
 |O impacto do problema é | Perda de informações importantes sobre o comportamento dos alunos;Falta de comunicação entre professores, coordenação e responsáveis;Dificuldade de acompanhamento e análise de reincidência de advertências;Demora na tomada de decisões pedagógicas ou disciplinares;Falta de transparência, o que pode prejudicar a relação entre escola e família. |
-|Uma solução seria | A solução é desenvolver um módulo digital integrado ao SUAP que permita que todas as advertências registradas para um aluno sejam comunicadas automaticamente aos pais ou responsáveis, sem necessidade de enviar avisos em papel.|
+|Uma solução seria | Um sistema centralizado que automatize notificações, sugira penalidades e gerencie assinaturas digitais.|
 
 ## 2.2 Problemas a serem resolvidos
 1.Falta de comunicação imediata com os pais:
-O SUAP não envia nenhum aviso automático quando uma advertência é registrada, fazendo com que os responsáveis só saibam do problema muito tempo depois;
+O SU
+AP não envia nenhum aviso automático quando uma advertência é registrada, fazendo com que os responsáveis só saibam do problema muito tempo depois;
 
 2.Dependência de avisos em papel:
 A escola precisa imprimir advertências e enviá-las manualmente para os pais, o que aumenta o risco de perda, atraso ou esquecimento;
@@ -41,63 +42,37 @@ Como tudo é manual, há chances de erros como esquecer de enviar o papel, entre
 # 3. Descrição da Parte Interessada e do Usuário
 
 
-1. Coordenação Pedagógica:
+## 3.1 Resumo das Partes Interessadas
+Direção Geral/Ensino: Interessados na conformidade legal e estatísticas.
 
--Responsável por acompanhar a disciplina dos alunos;
+Corpo Docente: Interessados na agilidade do relato.
 
--Precisa de um sistema eficiente que facilite o registro, controle e acompanhamento das advertências;
+Responsáveis: Interessados no acompanhamento imediato da conduta dos filhos.
 
--Interesse: melhorar a comunicação com os responsáveis e reduzir retrabalho manual.
+## 3.2 Resumo dos Usuários
+Administrador: Gerencia usuários e permissões.
 
+-Emissor (Prof./Coord.): Registra a ocorrência inicial.
 
-2. Professores e Servidores:
+-Gestor (Coordenador): Analisa, define penalidades e assina.
 
--São quem registra advertências no SUAP;
-
--Necessitam de um processo simples, rápido e confiável;
-
--Interesse: eliminar uso de papel e garantir que os responsáveis estejam cientes das advertências.
-
-
-3. Pais e Responsáveis pelos Alunos:
-
--São os principais destinatários das advertências;
-
--Precisam receber notificações de forma rápida, clara e acessível;
-
--Interesse: acompanhar o comportamento dos alunos e estar informados sem depender de papel.
-
-
-4. Alunos:
-
--São os sujeitos das advertências;
-
--Interesse: garantir que o acompanhamento disciplinar seja transparente e que informações cheguem aos responsáveis corretamente.
-
-
-5. Equipe que desenvolverá o projeto do IFPI:
-
--Responsável por implementar, manter e integrar o novo módulo ao SUAP;
-
--Interesse: garantir compatibilidade, segurança e estabilidade do sistema.
+-Aluno/Responsável: Visualiza e assina a ciência da infração.
 
 # 4. Visão Geral do Produto
 
 ## 4.1 Perspectiva do Produto
 O produto será uma melhoria do sistema SUAP já existente no IFPI.
 Atualmente, quando uma advertência é registrada para um aluno, a comunicação com os pais não acontece automaticamente — os servidores precisam imprimir um aviso em papel e enviar manualmente.
-A proposta é criar um módulo digital dentro do próprio SUAP que envie notificações diretamente para os responsáveis (por e-mail, aplicativo ou painel do responsável), eliminando o uso de papel e agilizando o processo.
+O SGIE funcionará como um módulo complementar à gestão acadêmica, focado exclusivamente no ciclo de vida das sanções disciplinares conforme a Organização Didática do IFPI.
 
 ## 4.2 Resumo dos Recursos
--Envio automático de advertências para pais e responsáveis;
+-Notificações automáticas via e-mail/push.
 
--Área no SUAP onde os responsáveis podem visualizar todas as advertências do aluno;
+-Motor de regras para sugestão de penalidades.
 
--Registro de confirmação de leitura pelo responsável;
+-Módulo de assinatura digital/token.
 
--Histórico de advertências organizado por data;
-
--Painel administrativo para que servidores possam registrar advertências sem precisar imprimir avisos.
+-Dashboard de reincidências.
 
 # 5. Recursos do Produto(Funcionalidade)
 1.Cadastro de responsáveis:
@@ -113,41 +88,50 @@ Visualização das advertências, datas, motivos e professores que registraram.
 O responsável deve confirmar que leu a advertência, e essa confirmação fica registrada no SUAP.
 
 5.Histórico e relatórios:
-Listagem de todas as advertências de cada aluno, gerando relatórios para a coordenação.
+1. RF01: Registro de infração com upload de evidências.
+
+2. RF02: Envio automático de notificações aos responsáveis.
+
+3. RF03: Consulta automática ao histórico de reincidências.
+
+4. RF04: Geração de termos de ciência para assinatura digital.
+
+5. RF05: Relatórios estatísticos de indisciplina.
 
 6.Alertas para servidores:
 Caso o responsável não visualize a advertência dentro de um tempo definido, o sistema alerta a escola.
 
-# 6. Restrições
+# 6. Casos de Uso
 
-## 6.1 Restrições de Design 
--A interface deve seguir o padrão visual atual do SUAP para manter consistência;
+## 6.1 Diagrama de Casos e Uso
 
--As telas devem ser simples para que pais com pouca familiaridade com tecnologia consigam usar;
 
--O módulo precisa se adaptar tanto ao computador quanto ao celular (responsividade).
 
-## 6.2 Restrições de Segurança
--As informações dos alunos são confidenciais e devem ser protegidas conforme a LGPD(Lei Geral de Proteção de Dados Pessoais — lei brasileira (Lei nº 13.709/2018) que define como dados pessoais devem ser coletados, usados, armazenados e protegidos.);
 
--O acesso dos responsáveis deve ser autenticado (login e senha, ou verificação por e-mail);
+## 6.2 Fluxo de Casos de Uso
+1. Início: Professor relata a falta.
 
--Os servidores só podem visualizar os alunos pertencentes às suas turmas/setores;
+2. Notificação: Sistema avisa Coordenação e Pais.
 
-Todas as ações devem ser registradas em log (quem registrou advertência, quando, quem visualizou etc.).
-## 6.3 Restrições de Metodologia(Processos e Ferramentas)
--O sistema precisa ser compatível com a estrutura atual do SUAP (Django/Python, PostgreSQL);
+3. Decisão: Coordenador aplica penalidade baseada no histórico.
 
--O desenvolvimento deve seguir metodologias ágeis simples (como Scrum ou Kanban).
+4. Assinatura: Aluno e Pais assinam; Autoridades validam.
 
-Ferramentas recomendadas:
+5. Fim: Status muda para "Concluída".  
 
-1.Git e GitHub para versionamento;
+# 7. Restrições
 
-2.Figma para prototipação(Figma é uma ferramenta de design que permite criar protótipos e layouts de telas de sites e sistemas.);
+## 7.1 Restrições de Desing
+-Interface responsiva (acesso via celular por pais e professores);
 
-3.Postman para testar APIs(Postman é uma ferramenta usada para testar APIs, que são os “canais” de comunicação entre o sistema e outras partes (como o SUAP ou envio de notificações).);
+-Seguir o guia de identidade visual do IFPI.
 
-4.VS Code como editor de código.
+## 7.2 Restrições de Segurança
+-Conformidade com a LGPD (dados de menores);
 
--O módulo deve ser testado antes de ser integrado ao SUAP oficial para evitar erros no sistema principal.
+-Assinaturas validadas por Token ou login único.
+
+## 7.3 Restrições de Metodologia
+-Desenvolvimento ágil (Scrum);
+
+-Versionamento via Git.
