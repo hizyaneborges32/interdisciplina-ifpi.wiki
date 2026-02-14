@@ -33,10 +33,10 @@ Os pais não têm acesso digital organizado às advertências do aluno, dificult
 6.Baixa eficiência no acompanhamento disciplinar:
 A coordenação não consegue identificar rapidamente se os responsáveis estão cientes e envolvidos no processo educativo do aluno;
 
-6.Custo e desperdício de papel:
+7.Custo e desperdício de papel:
 O uso constante de impressões gera gastos e vai contra práticas sustentáveis de digitalização de processos;
 
-7.Risco de falhas humanas:
+8.Risco de falhas humanas:
 Como tudo é manual, há chances de erros como esquecer de enviar o papel, entregar ao aluno errado ou não registrar o recebimento;
 
 # 3. Descrição da Parte Interessada e do Usuário
