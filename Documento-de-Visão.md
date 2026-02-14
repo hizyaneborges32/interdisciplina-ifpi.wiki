@@ -1,4 +1,5 @@
 # 1. Escopo do Projeto
+
 O projeto consiste no desenvolvimento de um Sistema de Gestão de Infrações Escolares (SGIE) para o IFPI. O sistema automatiza desde o relato inicial da indisciplina até o arquivamento da ocorrência, integrando professores, coordenadores, alunos e responsáveis em uma plataforma única com assinaturas digitais.
 
 # 2. Diagrama de Classes
@@ -75,19 +76,7 @@ O SGIE funcionará como um módulo complementar à gestão acadêmica, focado ex
 -Dashboard de reincidências.
 
 # 5. Recursos do Produto(Funcionalidade)
-1.Cadastro de responsáveis:
-Permitir que os responsáveis tenham acesso ao SUAP ou recebam notificações por e-mail/telefone.
 
-2.Notificação automática:
-Assim que a advertência for registrada, o sistema envia uma notificação para o responsável.
-
-3.Painel do responsável:
-Visualização das advertências, datas, motivos e professores que registraram.
-
-4.Aviso com confirmação de leitura:
-O responsável deve confirmar que leu a advertência, e essa confirmação fica registrada no SUAP.
-
-5.Histórico e relatórios:
 1. RF01: Registro de infração com upload de evidências.
 
 2. RF02: Envio automático de notificações aos responsáveis.
