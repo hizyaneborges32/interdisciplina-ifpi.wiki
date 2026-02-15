@@ -93,7 +93,7 @@ Caso o responsável não visualize a advertência dentro de um tempo definido, o
 # 6. Casos de Uso
 
 ## 6.1 Diagrama de Casos e Uso
-![alt](https://1drv.ms/i/c/256ecfbf8a2c74a4/IQCUQc0Fij7LToHcNgDeSEXDASaJ7rGSe3xw3BUNhym1boY?e=9ic1i4)
+![Texto Alternativo para acessibilidade](https://1drv.ms/i/c/256ecfbf8a2c74a4/IQCUQc0Fij7LToHcNgDeSEXDASaJ7rGSe3xw3BUNhym1boY?e=9ic1i4)
 
 
 ## 6.2 Fluxo de Casos de Uso
