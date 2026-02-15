@@ -1,4 +1,4 @@
-![alt](url)# 1. Escopo do Projeto
+# 1. Escopo do Projeto
 
 O projeto consiste no desenvolvimento de um Sistema de Gestão de Infrações Escolares (SGIE) para o IFPI. O sistema automatiza desde o relato inicial da indisciplina até o arquivamento da ocorrência, integrando professores, coordenadores, alunos e responsáveis em uma plataforma única com assinaturas digitais.
 
@@ -93,7 +93,7 @@ Caso o responsável não visualize a advertência dentro de um tempo definido, o
 # 6. Casos de Uso
 
 ## 6.1 Diagrama de Casos e Uso
-![Texto Alternativo para acessibilidade](https://1drv.ms/i/c/256ecfbf8a2c74a4/IQCUQc0Fij7LToHcNgDeSEXDASaJ7rGSe3xw3BUNhym1boY?e=9ic1i4)
+<img width="775" height="434" alt="Image" src="https://github.com/user-attachments/assets/df338840-e2a3-4f5e-bfb3-25229196a05a" />
 
 
 ## 6.2 Fluxo de Casos de Uso
