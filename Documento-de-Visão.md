@@ -2,7 +2,7 @@
 
 O projeto consiste no desenvolvimento de um Sistema de Gestão de Infrações Escolares (SGIE) para o IFPI. O sistema automatiza desde o relato inicial da indisciplina até o arquivamento da ocorrência, integrando professores, coordenadores, alunos e responsáveis em uma plataforma única com assinaturas digitais.
 
-# 2. Diagrama de Classes
+# 2. Problema
 
 Atualmente, quando um aluno recebe uma advertência no IFPI, o SUAP não comunica automaticamente os pais ou responsáveis,ou seja,os própios professores,diretores,etc,precisam imprimir um aviso e entregar manualmente.
 
